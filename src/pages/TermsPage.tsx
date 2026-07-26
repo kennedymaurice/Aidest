@@ -25,6 +25,14 @@ const sections = [
     { id: "information-submissions", label: "Information You Submit" },
     { id: "consultations", label: "Consultation Requests" },
     { id: "careers", label: "Careers and Associate Applications" },
+    {
+        id: "equality-gender-parity",
+        label: "Equality, Inclusion and Gender Parity",
+    },
+    {
+        id: "whistleblowing",
+        label: "Whistleblowing and Reporting Misconduct",
+    },
     { id: "professional-services", label: "Professional Services" },
     { id: "intellectual-property", label: "Intellectual Property" },
     { id: "third-party-services", label: "Third-Party Services" },
@@ -274,6 +282,10 @@ export default function TermsPage() {
                                         "Interfere with the security, performance, availability, or proper operation of the website.",
                                         "Use Aidest’s name, branding, content, credentials, case studies, or personnel profiles to imply an unauthorised relationship or endorsement.",
                                         "Reverse engineer, reproduce, commercially exploit, or create derivative works from protected website components except where permitted by law.",
+                                        "Use the website or Aidest’s communication channels to discriminate against, harass, intimidate, exploit, threaten, or victimise another person.",
+                                        "Knowingly submit a false, malicious, fabricated, or retaliatory whistleblower report.",
+                                        "Attempt to identify, expose, threaten, punish, or disadvantage a whistleblower, complainant, witness, or person participating in an investigation.",
+                                        "Conceal, destroy, alter, or interfere with evidence relating to suspected misconduct, discrimination, corruption, fraud, or another reportable concern.",
                                     ]}
                                 />
 
@@ -371,11 +383,231 @@ export default function TermsPage() {
                                     Additional consent may be requested before reference or
                                     background checks are undertaken.
                                 </p>
+
+                                <p>
+                                    Aidest seeks to make employment and professional-engagement
+                                    decisions fairly and on the basis of relevant competence,
+                                    qualifications, experience, integrity, performance,
+                                    availability, and assignment requirements.
+                                </p>
+
+                                <p>
+                                    Aidest does not support unlawful discrimination or harassment
+                                    during recruitment, selection, onboarding, assignment
+                                    allocation, remuneration, professional development, performance
+                                    evaluation, promotion, or termination.
+                                </p>
+
+                                <p>
+                                    Where reasonably practicable, Aidest may consider gender
+                                    representation, inclusion, accessibility, regional
+                                    participation, and opportunities for underrepresented
+                                    professionals when forming internal or assignment-specific
+                                    teams.
+                                </p>
+                            </LegalSection>
+
+                            <LegalSection
+                                id="equality-gender-parity"
+                                number="10"
+                                title="Equality, Inclusion and Gender Parity"
+                            >
+                                <p>
+                                    Aidest is committed to conducting its professional activities in
+                                    a manner that promotes equality, dignity, inclusion, fairness,
+                                    and respect for every person.
+                                </p>
+
+                                <p>
+                                    Aidest does not support unlawful discrimination, harassment,
+                                    victimisation, exclusion, or unequal treatment on the basis of
+                                    sex, gender, pregnancy, marital status, race, colour, ethnic or
+                                    social origin, nationality, disability, age, religion, belief,
+                                    language, health status, political or other opinion, or any
+                                    other status protected by applicable law.
+                                </p>
+
+                                <p>This commitment applies, where relevant, to:</p>
+
+                                <LegalList
+                                    items={[
+                                        "Recruitment, selection, appointment, and engagement of employees, consultants, associates, interns, suppliers, and project personnel.",
+                                        "Allocation of assignments, responsibilities, professional-development opportunities, and leadership roles.",
+                                        "Remuneration, fees, benefits, performance evaluation, promotion, and other terms of engagement.",
+                                        "Participation in meetings, consultations, research, field activities, training, and stakeholder processes.",
+                                        "Access to Aidest’s services, communication channels, and professional opportunities.",
+                                        "Treatment of clients, partners, suppliers, community representatives, and other stakeholders.",
+                                    ]}
+                                />
+
+                                <p>
+                                    Aidest seeks to promote meaningful gender participation and to
+                                    remove unreasonable barriers that may prevent women, men,
+                                    persons with disabilities, young professionals, and other
+                                    underrepresented groups from participating fully in professional
+                                    and organisational opportunities.
+                                </p>
+
+                                <p>
+                                    Where appropriate and lawful, Aidest may take proportionate
+                                    affirmative or corrective measures intended to improve equality
+                                    of opportunity, address identified disadvantage, or strengthen
+                                    representation. Such measures will not replace competence,
+                                    professional standards, assignment requirements, or legitimate
+                                    selection criteria.
+                                </p>
+
+                                <p>
+                                    Aidest supports equal remuneration for work of equal value and
+                                    seeks to make employment and engagement decisions on the basis
+                                    of relevant qualifications, competence, experience, performance,
+                                    integrity, availability, and the genuine requirements of the
+                                    role or assignment.
+                                </p>
+
+                                <p>
+                                    Harassment, including sexual harassment, gender-based
+                                    harassment, bullying, intimidation, degrading treatment, and
+                                    retaliation against a person who raises a good-faith equality
+                                    concern, is inconsistent with Aidest’s standards and may result
+                                    in investigation, corrective action, termination of an
+                                    engagement, referral to an employer or client, or reporting to
+                                    an appropriate authority.
+                                </p>
+
+                                <p>
+                                    A person who believes that they have experienced or witnessed
+                                    discrimination, harassment, exclusion, or unfair treatment
+                                    connected with Aidest may raise the matter through the contact
+                                    details provided in these Terms. Reports will be handled as
+                                    sensitively and confidentially as reasonably possible, subject
+                                    to the need to investigate, respond fairly, protect affected
+                                    persons, and comply with the law.
+                                </p>
+                            </LegalSection>
+
+                            <LegalSection
+                                id="whistleblowing"
+                                number="11"
+                                title="Whistleblowing and Reporting Misconduct"
+                            >
+                                <p>
+                                    Aidest encourages employees, consultants, associates,
+                                    applicants, clients, suppliers, partners, project participants,
+                                    and members of the public to report genuine concerns about
+                                    suspected wrongdoing connected with Aidest, its personnel, its
+                                    assignments, or persons acting on its behalf.
+                                </p>
+
+                                <p>Reportable concerns may include suspected:</p>
+
+                                <LegalList
+                                    items={[
+                                        "Bribery, corruption, fraud, theft, embezzlement, or financial misconduct.",
+                                        "Conflict of interest, undisclosed personal benefit, favouritism, or improper influence.",
+                                        "Procurement manipulation, collusion, bid interference, false invoicing, or supplier misconduct.",
+                                        "Misuse of client, organisational, donor, or public resources.",
+                                        "Falsification of records, qualifications, reports, evidence, data, expenses, or performance results.",
+                                        "Serious breach of law, regulation, professional duty, contractual obligation, or Aidest policy.",
+                                        "Discrimination, harassment, sexual harassment, gender-based violence, exploitation, abuse, or intimidation.",
+                                        "Unsafe, unethical, environmentally harmful, or professionally improper conduct.",
+                                        "Unauthorised disclosure, concealment, destruction, or misuse of confidential or personal information.",
+                                        "Retaliation against a person who has raised or assisted with a genuine concern.",
+                                        "Deliberate concealment of any of the matters listed above.",
+                                    ]}
+                                />
+
+                                <p>
+                                    A report should be made honestly and in good faith, with a
+                                    reasonable belief that the information disclosed may be true. A
+                                    reporter is not expected to prove the allegation before raising
+                                    it, but should provide the available facts, documents, dates,
+                                    persons involved, and other relevant information where
+                                    reasonably possible.
+                                </p>
+
+                                <p>
+                                    Reports may be submitted through Aidest’s official contact
+                                    channels. Where the concern involves the person who ordinarily
+                                    receives enquiries, the reporter should state that the
+                                    communication is a confidential whistleblower report and request
+                                    that it be escalated to an independent director, senior
+                                    responsible person, professional adviser, client representative,
+                                    or appropriate external authority.
+                                </p>
+
+                                <p>
+                                    Aidest will seek to assess and address reports impartially,
+                                    promptly, and proportionately. Depending on the nature of the
+                                    concern, this may include:
+                                </p>
+
+                                <LegalList
+                                    items={[
+                                        "Acknowledging and recording the report.",
+                                        "Conducting a preliminary assessment.",
+                                        "Requesting clarification or supporting information.",
+                                        "Preserving relevant documents and evidence.",
+                                        "Appointing an appropriate person to investigate.",
+                                        "Giving affected persons a fair opportunity to respond.",
+                                        "Taking corrective, disciplinary, contractual, or protective action.",
+                                        "Reporting suspected criminal, regulatory, professional, or safeguarding matters to a competent authority.",
+                                        "Communicating an appropriate outcome to the reporter where lawful and reasonably possible.",
+                                    ]}
+                                />
+
+                                <p>
+                                    Aidest prohibits retaliation against a person who makes a
+                                    genuine report, participates in an investigation, provides
+                                    information, or refuses to participate in unlawful conduct.
+                                    Prohibited retaliation includes dismissal, demotion,
+                                    intimidation, harassment, threats, discrimination, unfavourable
+                                    reassignment, denial of opportunity, adverse contractual
+                                    treatment, blacklisting, or any comparable disadvantage.
+                                </p>
+
+                                <p>
+                                    A person who believes they have experienced retaliation should
+                                    report it immediately. Retaliation may itself result in
+                                    disciplinary, contractual, legal, or regulatory action.
+                                </p>
+
+                                <p>
+                                    Aidest will take reasonable steps to protect the identity of a
+                                    reporter and the confidentiality of the report. However,
+                                    absolute anonymity or confidentiality cannot be guaranteed where
+                                    disclosure is necessary to conduct a fair investigation, protect
+                                    another person, obtain legal advice, comply with a court order,
+                                    fulfil a regulatory duty, or report suspected unlawful conduct.
+                                </p>
+
+                                <p>
+                                    Anonymous reports may be considered, although anonymity can
+                                    limit Aidest’s ability to verify facts, request further
+                                    information, protect the reporter, or communicate the outcome.
+                                </p>
+
+                                <p>
+                                    A report made honestly will not result in adverse action merely
+                                    because it is not ultimately substantiated. This protection does
+                                    not extend to a person who knowingly submits false information,
+                                    fabricates evidence, acts maliciously, or uses the reporting
+                                    process to harass, defame, threaten, or improperly disadvantage
+                                    another person.
+                                </p>
+
+                                <p>
+                                    Nothing in these Terms prevents a person from making a lawful
+                                    report directly to the Ethics and Anti-Corruption Commission,
+                                    the police, a regulator, a professional body, a court, a client,
+                                    a donor, an employer, or another authority entitled to receive
+                                    the information.
+                                </p>
                             </LegalSection>
 
                             <LegalSection
                                 id="professional-services"
-                                number="10"
+                                number="12"
                                 title="Professional Services and No Reliance"
                             >
                                 <p>
@@ -401,7 +633,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="intellectual-property"
-                                number="11"
+                                number="13"
                                 title="Intellectual Property"
                             >
                                 <p>
@@ -440,7 +672,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="third-party-services"
-                                number="12"
+                                number="14"
                                 title="Third-Party Websites and Services"
                             >
                                 <p>
@@ -468,7 +700,7 @@ export default function TermsPage() {
                                 </p>
                             </LegalSection>
 
-                            <LegalSection id="confidentiality" number="13" title="Confidentiality">
+                            <LegalSection id="confidentiality" number="15" title="Confidentiality">
                                 <p>
                                     General website communication does not automatically create a
                                     contractual duty of confidentiality beyond the protections
@@ -488,9 +720,19 @@ export default function TermsPage() {
                                     those obligations should be documented in a non-disclosure
                                     agreement, engagement contract, or other written instrument.
                                 </p>
+
+                                <p>
+                                    Whistleblower reports, discrimination complaints, harassment
+                                    reports, and related investigation materials will be handled on
+                                    a need-to-know basis. Information may nevertheless be disclosed
+                                    where reasonably necessary to investigate fairly, take
+                                    corrective action, protect an affected person, obtain
+                                    professional advice, comply with legal obligations, or make a
+                                    report to an appropriate authority.
+                                </p>
                             </LegalSection>
 
-                            <LegalSection id="disclaimers" number="14" title="Disclaimers">
+                            <LegalSection id="disclaimers" number="16" title="Disclaimers">
                                 <p>
                                     The website is provided on an “as available” and “as presented”
                                     basis. Aidest seeks to maintain accurate and useful information
@@ -517,7 +759,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="liability"
-                                number="15"
+                                number="17"
                                 title="Limitation of Liability"
                             >
                                 <p>
@@ -542,7 +784,7 @@ export default function TermsPage() {
                                 </p>
                             </LegalSection>
 
-                            <LegalSection id="indemnity" number="16" title="Indemnity">
+                            <LegalSection id="indemnity" number="18" title="Indemnity">
                                 <p>
                                     To the extent permitted by law, you agree to indemnify and hold
                                     Aidest harmless from reasonable claims, losses, liabilities,
@@ -562,7 +804,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="availability"
-                                number="17"
+                                number="19"
                                 title="Website Availability and Changes"
                             >
                                 <p>
@@ -587,7 +829,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="privacy"
-                                number="18"
+                                number="20"
                                 title="Privacy and Data Protection"
                             >
                                 <p>
@@ -604,6 +846,16 @@ export default function TermsPage() {
                                 </p>
 
                                 <p>
+                                    Personal information contained in whistleblower reports,
+                                    equality complaints, witness statements, investigation records,
+                                    and related correspondence may be processed for the prevention,
+                                    detection, investigation, and remediation of misconduct;
+                                    protection of affected persons; compliance with legal and
+                                    contractual obligations; and the establishment, exercise, or
+                                    defence of legal claims.
+                                </p>
+
+                                <p>
                                     Please review the{" "}
                                     <Link
                                         to="/privacy-policy"
@@ -617,7 +869,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="termination"
-                                number="19"
+                                number="21"
                                 title="Suspension or Termination of Access"
                             >
                                 <p>
@@ -642,7 +894,7 @@ export default function TermsPage() {
                                 </p>
                             </LegalSection>
 
-                            <LegalSection id="changes" number="20" title="Changes to these Terms">
+                            <LegalSection id="changes" number="22" title="Changes to these Terms">
                                 <p>
                                     Aidest may amend these Terms to reflect changes in the website,
                                     services, technology, business operations, legal requirements,
@@ -659,7 +911,7 @@ export default function TermsPage() {
 
                             <LegalSection
                                 id="governing-law"
-                                number="21"
+                                number="23"
                                 title="Governing Law and Dispute Resolution"
                             >
                                 <p>
@@ -679,7 +931,7 @@ export default function TermsPage() {
                                 </p>
                             </LegalSection>
 
-                            <LegalSection id="general" number="22" title="General Provisions">
+                            <LegalSection id="general" number="24" title="General Provisions">
                                 <p>
                                     If any provision of these Terms is found to be unlawful,
                                     invalid, or unenforceable, the remaining provisions will
@@ -705,7 +957,7 @@ export default function TermsPage() {
                                 </p>
                             </LegalSection>
 
-                            <LegalSection id="contact" number="23" title="Contact Us">
+                            <LegalSection id="contact" number="25" title="Contact Us">
                                 <p>
                                     Questions, concerns, or legal notices relating to these Terms
                                     may be directed to:

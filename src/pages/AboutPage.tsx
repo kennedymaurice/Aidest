@@ -1,9 +1,13 @@
 import {
     HiCheck,
+    HiOutlineAcademicCap,
     HiOutlineChartBarSquare,
+    HiOutlineCircleStack,
     HiOutlineGlobeEuropeAfrica,
+    HiOutlineHeart,
     HiOutlineLightBulb,
     HiOutlineScale,
+    HiOutlineSparkles,
     HiOutlineUserGroup,
 } from "react-icons/hi2";
 
@@ -16,26 +20,44 @@ const values = [
     {
         title: "Integrity",
         description:
-            "We communicate honestly, act responsibly and place professional accountability at the centre of every engagement.",
+            "We uphold the highest standards of ethics, transparency, accountability, and professionalism in every engagement.",
         icon: HiOutlineScale,
     },
     {
         title: "Excellence",
         description:
-            "We apply disciplined thinking, relevant expertise and careful execution to produce high-quality advisory work.",
+            "We apply disciplined thinking, relevant expertise, and careful execution to deliver results that exceed expectations.",
         icon: HiOutlineChartBarSquare,
-    },
-    {
-        title: "Collaboration",
-        description:
-            "We work with clients and stakeholders to design solutions that reflect organisational realities and can be sustained internally.",
-        icon: HiOutlineUserGroup,
     },
     {
         title: "Innovation",
         description:
-            "We use practical ideas, technology, evidence and new approaches to help organisations improve how they operate.",
+            "We embrace forward-thinking ideas, technology, evidence, and practical approaches that help organisations perform better.",
         icon: HiOutlineLightBulb,
+    },
+    {
+        title: "Client-Centricity",
+        description:
+            "We place each client’s priorities, operating realities, goals, and long-term success at the centre of our work.",
+        icon: HiOutlineHeart,
+    },
+    {
+        title: "Collaboration",
+        description:
+            "We value teamwork, shared expertise, open communication, and active participation by clients and stakeholders.",
+        icon: HiOutlineUserGroup,
+    },
+    {
+        title: "Sustainability",
+        description:
+            "We promote responsible practices and solutions that create lasting value for organisations, communities, and future generations.",
+        icon: HiOutlineGlobeEuropeAfrica,
+    },
+    {
+        title: "Capacity Building",
+        description:
+            "We empower organisations and professionals through practical knowledge, stronger systems, and transferable capability.",
+        icon: HiOutlineAcademicCap,
     },
 ];
 
@@ -48,6 +70,40 @@ const approach = [
     "Strengthen internal capability",
 ];
 
+const reasonsToChooseUs = [
+    {
+        title: "Proven delivery across sectors",
+        description:
+            "We bring practical experience supporting organisations across public institutions, development programmes, healthcare, procurement, technology, and private enterprise.",
+        icon: HiOutlineChartBarSquare,
+    },
+    {
+        title: "East African context",
+        description:
+            "We understand the institutional, regulatory, operational, cultural, and market realities that shape organisational performance across East Africa.",
+        icon: HiOutlineGlobeEuropeAfrica,
+    },
+    {
+        title: "Holistic, data-driven thinking",
+        description:
+            "We examine the wider system, use evidence to clarify priorities, and tailor recommendations to the client’s objectives and operating environment.",
+        icon: HiOutlineCircleStack,
+    },
+    {
+        title: "Committed professional expertise",
+        description:
+            "We organise passionate, accountable, and multidisciplinary expertise around each assignment and remain focused on the client’s success.",
+        icon: HiOutlineSparkles,
+    },
+];
+
+const sectors = [
+    "Public institutions",
+    "Development organisations",
+    "Healthcare organisations",
+    "Private enterprises",
+];
+
 export default function AboutPage() {
     useDocumentTitle("About");
 
@@ -56,7 +112,7 @@ export default function AboutPage() {
             <PageHeader
                 eyebrow="About Aidest"
                 title="Practical multidisciplinary consulting for stronger organisations and sustainable impact."
-                description="Aidest helps institutions strengthen projects, procurement, digital systems, healthcare programmes and organisational performance through context-responsive advisory."
+                description="Aidest helps institutions strengthen projects, supply chains, digital systems, healthcare programmes, and organisational performance through context-responsive advisory."
                 breadcrumbs={[{ label: "About" }]}
             />
 
@@ -74,8 +130,8 @@ export default function AboutPage() {
 
                         <p className="text-aidest-muted mt-6 max-w-xl text-lg leading-8">
                             Aidest combines strategic thinking with practical implementation support
-                            to help organisations move from complex challenges to stronger systems
-                            and measurable results.
+                            to help organisations move from complex challenges to stronger systems,
+                            measurable performance, and sustainable results.
                         </p>
 
                         <div className="from-aidest-green via-aidest-blue to-aidest-teal mt-8 h-1 w-28 rounded-full bg-gradient-to-r" />
@@ -86,88 +142,153 @@ export default function AboutPage() {
                             <p>
                                 Aidest Consulting Group Limited is a founder-led, multidisciplinary
                                 advisory firm serving public institutions, development
-                                organisations, healthcare organisations and private enterprises.
+                                organisations, healthcare organisations, and private enterprises.
                             </p>
 
                             <p>
                                 The firm works across project and programme management, procurement
                                 and supply-chain advisory, digital transformation, healthcare
-                                systems and institutional strengthening.
+                                systems, and institutional strengthening.
                             </p>
 
                             <p>
-                                Aidest’s purpose is to help organisations improve how they plan,
-                                procure, implement, monitor, learn and grow. Its work is designed
-                                not merely to produce recommendations, but to create practical
-                                systems, tools and internal capabilities that remain valuable after
-                                the consulting engagement.
+                                Aidest exists to help organisations improve how they plan, procure,
+                                implement, monitor, learn, and grow. Its work is designed not merely
+                                to produce recommendations, but to strengthen the systems, tools,
+                                decisions, and internal capabilities that enable lasting
+                                performance.
                             </p>
                         </div>
 
-                        <div className="mt-12 grid gap-5 sm:grid-cols-2">
-                            {values.map((value) => {
-                                const Icon = value.icon;
+                        <div className="mt-10 grid gap-5 sm:grid-cols-2">
+                            <div className="border-aidest-border bg-aidest-surface rounded-[2rem] border p-6">
+                                <p className="text-aidest-green text-xs font-extrabold tracking-[0.14em] uppercase">
+                                    Our positioning
+                                </p>
 
-                                return (
-                                    <article
-                                        key={value.title}
-                                        className="group border-aidest-border bg-aidest-surface hover:border-aidest-blue/25 hover:bg-aidest-surface-blue hover:shadow-soft rounded-[2rem] border p-6 transition duration-300 hover:-translate-y-1"
-                                    >
-                                        <span className="text-aidest-blue ring-aidest-border group-hover:bg-aidest-navy group-hover:text-aidest-lime grid size-12 place-items-center rounded-2xl bg-white shadow-sm ring-1 transition">
-                                            <Icon className="size-6" aria-hidden="true" />
-                                        </span>
+                                <h3 className="font-display text-aidest-navy mt-4 text-xl font-extrabold">
+                                    Context-aware and implementation-focused
+                                </h3>
 
-                                        <h3 className="font-display text-aidest-navy mt-5 text-xl font-extrabold">
-                                            {value.title}
-                                        </h3>
+                                <p className="text-aidest-muted mt-3 text-sm leading-7">
+                                    We adapt every engagement to the client’s sector, institutional
+                                    maturity, stakeholders, resources, risks, and desired outcomes.
+                                </p>
+                            </div>
 
-                                        <p className="text-aidest-muted mt-3 text-sm leading-7">
-                                            {value.description}
-                                        </p>
-                                    </article>
-                                );
-                            })}
+                            <div className="border-aidest-border bg-aidest-surface-blue rounded-[2rem] border p-6">
+                                <p className="text-aidest-blue text-xs font-extrabold tracking-[0.14em] uppercase">
+                                    Our commitment
+                                </p>
+
+                                <h3 className="font-display text-aidest-navy mt-4 text-xl font-extrabold">
+                                    Practical value beyond the engagement
+                                </h3>
+
+                                <p className="text-aidest-muted mt-3 text-sm leading-7">
+                                    We aim to leave clients with stronger capability, clearer
+                                    systems, and tools they can continue using internally.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </Container>
             </section>
 
-            <section className="section-padding bg-aidest-navy text-white">
+            <section className="section-padding bg-aidest-navy relative isolate overflow-hidden text-white">
+                <div
+                    aria-hidden="true"
+                    className="bg-aidest-grid absolute inset-0 -z-20 opacity-[0.08]"
+                />
+
+                <div
+                    aria-hidden="true"
+                    className="bg-aidest-blue/20 absolute -top-36 -left-36 -z-10 size-[30rem] rounded-full blur-[120px]"
+                />
+
+                <div
+                    aria-hidden="true"
+                    className="bg-aidest-green/15 absolute -right-40 -bottom-40 -z-10 size-[34rem] rounded-full blur-[130px]"
+                />
+
                 <Container size="wide">
-                    <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
-                        <article className="rounded-[2rem] border border-white/10 bg-white/[0.06] p-7 sm:p-9">
+                    <div className="grid gap-8 lg:grid-cols-2">
+                        <article className="rounded-[2rem] border border-white/10 bg-white/[0.06] p-7 backdrop-blur-sm sm:p-9">
                             <p className="text-aidest-lime text-xs font-extrabold tracking-[0.15em] uppercase">
                                 Our vision
                             </p>
 
                             <h2 className="font-display mt-5 text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl">
-                                To be a trusted catalyst for sustainable growth and operational
+                                To be a leading catalyst for sustainable growth and operational
                                 excellence across Africa.
                             </h2>
 
                             <p className="mt-6 leading-8 text-white/65">
-                                We envision stronger African organisations equipped with the
-                                systems, capability, technology and professional support required to
-                                deliver lasting value.
+                                We seek to deliver innovative solutions in project management,
+                                technology, supply chain, and healthcare through trusted
+                                professional expertise.
                             </p>
                         </article>
 
-                        <article className="rounded-[2rem] border border-white/10 bg-white/[0.06] p-7 sm:p-9">
+                        <article className="rounded-[2rem] border border-white/10 bg-white/[0.06] p-7 backdrop-blur-sm sm:p-9">
                             <p className="text-aidest-lime text-xs font-extrabold tracking-[0.15em] uppercase">
                                 Our mission
                             </p>
 
                             <h2 className="font-display mt-5 text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl">
-                                To deliver practical, innovative and evidence-informed solutions
-                                that strengthen organisational performance.
+                                To empower organisations through tailored, high-impact consultancy
+                                services.
                             </h2>
 
                             <p className="mt-6 leading-8 text-white/65">
-                                We work collaboratively with clients to improve projects,
-                                procurement systems, digital operations, healthcare programmes and
-                                institutional capacity.
+                                We provide practical, data-driven solutions in project management,
+                                supply chain, information technology, and healthcare to enhance
+                                performance, drive value, and build resilient systems for our
+                                clients.
                             </p>
                         </article>
+                    </div>
+                </Container>
+            </section>
+
+            <section className="section-padding bg-white">
+                <Container size="wide">
+                    <div className="max-w-4xl">
+                        <span className="eyebrow">Our values</span>
+
+                        <h2 className="font-display text-aidest-navy mt-5 text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl lg:text-5xl">
+                            Principles that guide how we advise, collaborate, and deliver.
+                        </h2>
+
+                        <p className="text-aidest-muted mt-5 max-w-3xl text-lg leading-8">
+                            Our values shape our professional judgement, relationships, delivery
+                            standards, and the long-term impact we seek to create for every client.
+                        </p>
+                    </div>
+
+                    <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                        {values.map((value) => {
+                            const Icon = value.icon;
+
+                            return (
+                                <article
+                                    key={value.title}
+                                    className="group border-aidest-border bg-aidest-surface hover:border-aidest-blue/25 hover:bg-aidest-surface-blue hover:shadow-soft rounded-[2rem] border p-6 transition duration-300 hover:-translate-y-1"
+                                >
+                                    <span className="text-aidest-blue ring-aidest-border group-hover:bg-aidest-navy group-hover:text-aidest-lime grid size-12 place-items-center rounded-2xl bg-white shadow-sm ring-1 transition">
+                                        <Icon className="size-6" aria-hidden="true" />
+                                    </span>
+
+                                    <h3 className="font-display text-aidest-navy mt-5 text-xl font-extrabold">
+                                        {value.title}
+                                    </h3>
+
+                                    <p className="text-aidest-muted mt-3 text-sm leading-7">
+                                        {value.description}
+                                    </p>
+                                </article>
+                            );
+                        })}
                     </div>
                 </Container>
             </section>
@@ -200,7 +321,7 @@ export default function AboutPage() {
                                 className="border-aidest-border shadow-soft flex items-start gap-4 rounded-3xl border bg-white p-5"
                             >
                                 <span className="bg-aidest-navy font-display text-aidest-lime grid size-10 shrink-0 place-items-center rounded-2xl text-sm font-extrabold">
-                                    0{index + 1}
+                                    {String(index + 1).padStart(2, "0")}
                                 </span>
 
                                 <div className="pt-2">
@@ -212,21 +333,66 @@ export default function AboutPage() {
                 </Container>
             </section>
 
-            <section className="border-aidest-border border-y bg-white">
-                <Container size="wide" className="grid gap-8 py-12 sm:grid-cols-2 lg:grid-cols-4">
-                    {[
-                        "Public institutions",
-                        "Development organisations",
-                        "Healthcare organisations",
-                        "Private enterprises",
-                    ].map((organisation) => (
-                        <div
-                            key={organisation}
-                            className="text-aidest-navy flex items-center gap-3 font-bold"
-                        >
-                            <span className="bg-aidest-surface-green text-aidest-green grid size-8 place-items-center rounded-full">
+            <section className="section-padding bg-white">
+                <Container size="wide">
+                    <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
+                        <div>
+                            <span className="eyebrow">Why choose Aidest</span>
+
+                            <h2 className="font-display text-aidest-navy mt-5 text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-4xl lg:text-5xl">
+                                Professional expertise shaped around your goals, context, and
+                                long-term success.
+                            </h2>
+
+                            <p className="text-aidest-muted mt-6 text-lg leading-8">
+                                We combine multidisciplinary capability, contextual understanding,
+                                evidence, and practical implementation support to help clients
+                                achieve stronger and more sustainable outcomes.
+                            </p>
+                        </div>
+
+                        <div className="grid gap-5 sm:grid-cols-2">
+                            {reasonsToChooseUs.map((reason, index) => {
+                                const Icon = reason.icon;
+
+                                return (
+                                    <article
+                                        key={reason.title}
+                                        className="group border-aidest-border bg-aidest-surface hover:border-aidest-blue/25 hover:bg-aidest-surface-blue hover:shadow-card relative overflow-hidden rounded-[2rem] border p-6 transition duration-300 hover:-translate-y-1 sm:p-7"
+                                    >
+                                        <div className="flex items-start justify-between gap-5">
+                                            <span className="text-aidest-blue ring-aidest-border group-hover:bg-aidest-navy group-hover:text-aidest-lime grid size-12 place-items-center rounded-2xl bg-white shadow-sm ring-1 transition">
+                                                <Icon className="size-6" aria-hidden="true" />
+                                            </span>
+
+                                            <span className="font-display text-aidest-subtle text-sm font-extrabold">
+                                                {String(index + 1).padStart(2, "0")}
+                                            </span>
+                                        </div>
+
+                                        <h3 className="font-display text-aidest-navy mt-7 text-xl font-extrabold">
+                                            {reason.title}
+                                        </h3>
+
+                                        <p className="text-aidest-muted mt-3 text-sm leading-7">
+                                            {reason.description}
+                                        </p>
+                                    </article>
+                                );
+                            })}
+                        </div>
+                    </div>
+                </Container>
+            </section>
+
+            <section className="border-aidest-border bg-aidest-navy border-y text-white">
+                <Container size="wide" className="grid gap-6 py-10 sm:grid-cols-2 lg:grid-cols-4">
+                    {sectors.map((organisation) => (
+                        <div key={organisation} className="flex items-center gap-3 font-bold">
+                            <span className="text-aidest-lime grid size-8 place-items-center rounded-full bg-white/10">
                                 <HiCheck className="size-4" aria-hidden="true" />
                             </span>
+
                             {organisation}
                         </div>
                     ))}

@@ -26,7 +26,7 @@ export const team: TeamMember[] = [
     {
         slug: "ochieng-omondi",
         name: "Ochieng Omondi",
-        credentials: "MBA, MCIPS Chartered, MKISM",
+        credentials: "MBA (Supply Chain Management), MCIPS Chartered, CPSP-K, MKISM",
         role: "Founder & Lead Consultant",
         shortBio:
             "A procurement, supply-chain and project-management professional helping organisations strengthen systems, improve operational performance and achieve sustainable results.",
@@ -63,11 +63,15 @@ export const team: TeamMember[] = [
         qualifications: [
             {
                 abbreviation: "MBA",
-                label: "Master of Business Administration",
+                label: "Master of Business Administration (Supply Chain Management)",
             },
             {
                 abbreviation: "MCIPS",
                 label: "Chartered Member of the Chartered Institute of Procurement & Supply",
+            },
+            {
+                abbreviation: "CPSP-K",
+                label: "Certified Procurement and Supply Professional of Kenya",
             },
             {
                 abbreviation: "MKISM",
