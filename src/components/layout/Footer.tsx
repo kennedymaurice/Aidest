@@ -1,6 +1,8 @@
+import { useEffect, useState } from "react";
 import type { IconType } from "react-icons";
 import {
     HiArrowRight,
+    HiArrowUp,
     HiArrowUpRight,
     HiOutlineChatBubbleLeftRight,
     HiOutlineEnvelope,
@@ -21,10 +23,10 @@ const PHONE_NUMBER = "+254714686134";
 const WHATSAPP_URL = "https://wa.me/254714686134";
 
 const companyLinks = [
-    { label: "About Aidest", href: "/about" },
+    { label: "About Us", href: "/about" },
     { label: "Leadership", href: "/team" },
     { label: "Our Impact", href: "/impact" },
-    { label: "Careers & Associates", href: "/careers" },
+    { label: "Careers", href: "/careers" },
     { label: "Contact", href: "/contact" },
 ];
 
@@ -135,7 +137,7 @@ export function Footer() {
                                 className="group inline-flex min-h-12 items-center gap-3 rounded-full bg-[#25D366] px-5 text-sm font-extrabold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#1fb95a]"
                             >
                                 <FaWhatsapp className="size-5" aria-hidden="true" />
-                                WhatsApp Aidest
+                                WhatsApp Us
                                 <HiArrowUpRight
                                     className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                                     aria-hidden="true"
@@ -182,6 +184,13 @@ export function Footer() {
                         aria-label="Footer navigation"
                         className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3"
                     >
+                        <FooterColumn title="Company">
+                            {companyLinks.map((item) => (
+                                <FooterLink key={item.href} to={item.href}>
+                                    {item.label}
+                                </FooterLink>
+                            ))}
+                        </FooterColumn>
                         <FooterColumn title="Services">
                             {services.map((service) => (
                                 <FooterLink key={service.slug} to={`/services/${service.slug}`}>
@@ -190,19 +199,14 @@ export function Footer() {
                             ))}
                         </FooterColumn>
 
-                        <FooterColumn title="Industries">
-                            {industries.map((industry) => (
-                                <FooterLink key={industry.slug} to={`/industries/${industry.slug}`}>
-                                    {industry.shortTitle ?? industry.title}
-                                </FooterLink>
-                            ))}
-                        </FooterColumn>
-
                         <div className="grid gap-10">
-                            <FooterColumn title="Company">
-                                {companyLinks.map((item) => (
-                                    <FooterLink key={item.href} to={item.href}>
-                                        {item.label}
+                            <FooterColumn title="Industries">
+                                {industries.map((industry) => (
+                                    <FooterLink
+                                        key={industry.slug}
+                                        to={`/industries/${industry.slug}`}
+                                    >
+                                        {industry.shortTitle ?? industry.title}
                                     </FooterLink>
                                 ))}
                             </FooterColumn>
@@ -220,7 +224,54 @@ export function Footer() {
             </Container>
 
             <FooterBottomBar currentYear={currentYear} />
+            <BackToTopButton />
         </footer>
+    );
+}
+
+function BackToTopButton() {
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setIsVisible(window.scrollY > 300);
+        };
+
+        handleScroll();
+
+        window.addEventListener("scroll", handleScroll, {
+            passive: true,
+        });
+
+        return () => {
+            window.removeEventListener("scroll", handleScroll);
+        };
+    }, []);
+
+    const handleClick = () => {
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        window.scrollTo({
+            top: 0,
+            left: 0,
+            behavior: prefersReducedMotion ? "auto" : "smooth",
+        });
+    };
+
+    return (
+        <button
+            type="button"
+            onClick={handleClick}
+            aria-label="Back to the top of the page"
+            title="Back to top"
+            className={`bg-aidest-navy text-aidest-lime shadow-card hover:bg-aidest-lime hover:text-aidest-navy focus-visible:outline-aidest-lime fixed right-5 bottom-5 z-50 grid size-12 place-items-center rounded-full border border-white/20 transition-all duration-300 hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 sm:right-7 sm:bottom-7 sm:size-[3.25rem] ${
+                isVisible
+                    ? "pointer-events-auto translate-y-0 opacity-100"
+                    : "pointer-events-none translate-y-4 opacity-0"
+            }`}
+        >
+            <HiArrowUp className="size-5" aria-hidden="true" />
+        </button>
     );
 }
 
@@ -375,16 +426,6 @@ function FooterBottomBar({ currentYear }: FooterBottomBarProps) {
             >
                 <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
                     <p>© {currentYear} Aidest Consulting Group Limited. All rights reserved.</p>
-
-                    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-                        <Link to="/privacy-policy" className="transition hover:text-white">
-                            Privacy
-                        </Link>
-
-                        <Link to="/terms-of-use" className="transition hover:text-white">
-                            Terms
-                        </Link>
-                    </div>
                 </div>
 
                 <p>

@@ -215,7 +215,7 @@ export function HeroSection() {
                                     variant: "primary",
                                     size: "lg",
                                     className:
-                                        "group min-h-14 w-full justify-between px-5 sm:w-auto sm:justify-center sm:px-7",
+                                        "group min-h-14 w-full justify-center px-5 sm:w-auto sm:px-7",
                                 })}
                             >
                                 <span>Request a Consultation</span>
