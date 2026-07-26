@@ -18,3 +18,21 @@ createRoot(rootElement).render(
         </BrowserRouter>
     </StrictMode>,
 );
+
+function removeInitialLoader() {
+    const loader = document.getElementById("initial-loader");
+
+    if (!loader) {
+        return;
+    }
+
+    loader.classList.add("is-hidden");
+
+    window.setTimeout(() => {
+        loader.remove();
+    }, 550);
+}
+
+window.requestAnimationFrame(() => {
+    window.requestAnimationFrame(removeInitialLoader);
+});

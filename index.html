@@ -2,18 +2,242 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+        <title>Aidest Consulting Group Limited</title>
+
         <meta
             name="description"
-            content="Aidest Consultancy Group delivers project management, procurement, digital transformation, and healthcare advisory solutions."
+            content="Aidest Consulting Group Limited provides practical advisory solutions in project and programme management, procurement and supply chain, digital transformation, healthcare systems, and institutional development across Africa."
         />
-        <meta name="theme-color" content="#071b33" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+        <meta
+            name="keywords"
+            content="Aidest Consulting Group, consultancy Kenya, project management consultancy, procurement advisory, supply chain consulting, digital transformation, healthcare systems advisory, institutional development, East Africa consultancy"
+        />
+
+        <meta name="author" content="Aidest Consulting Group Limited" />
+        <meta name="application-name" content="Aidest" />
+        <meta name="apple-mobile-web-app-title" content="Aidest" />
+        <meta name="format-detection" content="telephone=no" />
+
+        <meta name="theme-color" content="#03305C" />
+        <meta name="msapplication-TileColor" content="#03305C" />
+
+        <meta name="robots" content="index, follow" />
+        <meta name="googlebot" content="index, follow" />
+
+        <link rel="canonical" href="https://www.aidest.co.ke/" />
+
+        <!-- Favicons -->
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+        <link rel="shortcut icon" href="/favicon.ico" />
+
+        <!-- PWA -->
         <link rel="manifest" href="/site.webmanifest" />
-        <title>Aidest Consultancy Group</title>
+
+        <!-- Open Graph -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Aidest Consulting Group Limited" />
+        <meta property="og:url" content="https://www.aidest.co.ke/" />
+
+        <meta property="og:title" content="Aidest Consulting Group Limited" />
+
+        <meta
+            property="og:description"
+            content="Practical multidisciplinary consulting for stronger organisations, resilient systems, and sustainable impact across Africa."
+        />
+
+        <meta property="og:image" content="https://www.aidest.co.ke/aidest-logo.svg" />
+
+        <meta property="og:image:alt" content="Aidest Consulting Group Limited" />
+
+        <meta property="og:locale" content="en_KE" />
+
+        <!-- X / Twitter -->
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <meta name="twitter:title" content="Aidest Consulting Group Limited" />
+
+        <meta
+            name="twitter:description"
+            content="Practical multidisciplinary consulting for stronger organisations, resilient systems, and sustainable impact across Africa."
+        />
+
+        <meta name="twitter:image" content="https://www.aidest.co.ke/aidest-logo.svg" />
+
+        <!-- Initial splash screen styles -->
+        <style>
+            :root {
+                color-scheme: light;
+                font-family:
+                    Inter,
+                    ui-sans-serif,
+                    system-ui,
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    sans-serif;
+                background: #ffffff;
+            }
+
+            html {
+                scroll-behavior: smooth;
+                background: #ffffff;
+            }
+
+            body {
+                margin: 0;
+                min-width: 320px;
+                min-height: 100vh;
+                background: #ffffff;
+            }
+
+            #root {
+                min-height: 100vh;
+            }
+
+            #initial-loader {
+                position: fixed;
+                inset: 0;
+                z-index: 99999;
+                display: grid;
+                place-items: center;
+                overflow: hidden;
+                background:
+                    radial-gradient(circle at 18% 20%, rgba(2, 113, 181, 0.2), transparent 32%),
+                    radial-gradient(circle at 82% 76%, rgba(100, 180, 51, 0.16), transparent 34%),
+                    #03305c;
+                transition:
+                    opacity 500ms ease,
+                    visibility 500ms ease;
+            }
+
+            #initial-loader.is-hidden {
+                opacity: 0;
+                visibility: hidden;
+                pointer-events: none;
+            }
+
+            .initial-loader__inner {
+                display: flex;
+                width: min(88vw, 420px);
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .initial-loader__logo-wrap {
+                display: grid;
+                place-items: center;
+                width: min(78vw, 340px);
+                border-radius: 24px;
+                padding: 16px 20px;
+                background: #ffffff;
+                box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+                animation: loader-rise 700ms ease both;
+            }
+
+            .initial-loader__logo {
+                display: block;
+                width: 100%;
+                height: auto;
+            }
+
+            .initial-loader__label {
+                margin: 24px 0 0;
+                color: rgba(255, 255, 255, 0.72);
+                font-size: 12px;
+                font-weight: 800;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+            }
+
+            .initial-loader__track {
+                width: min(72vw, 280px);
+                height: 4px;
+                margin-top: 18px;
+                overflow: hidden;
+                border-radius: 999px;
+                background: rgba(255, 255, 255, 0.14);
+            }
+
+            .initial-loader__bar {
+                width: 42%;
+                height: 100%;
+                border-radius: inherit;
+                background: linear-gradient(90deg, #64b433, #0271b5, #64b433);
+                animation: loader-progress 1.25s ease-in-out infinite;
+            }
+
+            @keyframes loader-rise {
+                from {
+                    opacity: 0;
+                    transform: translateY(14px) scale(0.98);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0) scale(1);
+                }
+            }
+
+            @keyframes loader-progress {
+                0% {
+                    transform: translateX(-120%);
+                }
+
+                100% {
+                    transform: translateX(340%);
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+
+                .initial-loader__logo-wrap,
+                .initial-loader__bar {
+                    animation: none;
+                }
+
+                #initial-loader {
+                    transition: none;
+                }
+            }
+        </style>
     </head>
+
     <body>
+        <div id="initial-loader" role="status" aria-label="Loading Aidest Consulting Group">
+            <div class="initial-loader__inner">
+                <div class="initial-loader__logo-wrap">
+                    <img
+                        src="/aidest-logo.svg"
+                        alt="Aidest Consulting Group Limited"
+                        class="initial-loader__logo"
+                    />
+                </div>
+
+                <p class="initial-loader__label">Solutions that drive impact</p>
+
+                <div class="initial-loader__track" aria-hidden="true">
+                    <div class="initial-loader__bar"></div>
+                </div>
+            </div>
+        </div>
+
         <div id="root"></div>
+
+        <noscript> This website requires JavaScript to function correctly. </noscript>
+
         <script type="module" src="/src/main.tsx"></script>
     </body>
 </html>
