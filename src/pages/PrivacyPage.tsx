@@ -14,7 +14,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { useDocumentTitle } from "@/hooks/useDocumentTitle";
 
 const EFFECTIVE_DATE = "25 July 2026";
-const PRIVACY_EMAIL = "info@aidest.co.ke";
+const PRIVACY_EMAIL = "info@aidestconsulting.co.ke";
 
 const sections = [
     { id: "introduction", label: "Introduction" },

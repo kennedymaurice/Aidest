@@ -13,7 +13,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { useDocumentTitle } from "@/hooks/useDocumentTitle";
 
 const EFFECTIVE_DATE = "25 July 2026";
-const CONTACT_EMAIL = "info@aidest.co.ke";
+const CONTACT_EMAIL = "info@aidestconsulting.co.ke";
 
 const sections = [
     { id: "acceptance", label: "Acceptance of these Terms" },

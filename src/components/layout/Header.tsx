@@ -52,14 +52,14 @@ export function Header() {
                             </span>
 
                             <a
-                                href="mailto:info@aidest.co.ke"
+                                href="mailto:info@aidestconsulting.co.ke"
                                 className="inline-flex items-center gap-2 transition hover:text-white"
                             >
                                 <HiOutlineEnvelope
                                     className="text-aidest-lime size-4"
                                     aria-hidden="true"
                                 />
-                                info@aidest.co.ke
+                                info@aidestconsulting.co.ke
                             </a>
                         </div>
                     </Container>

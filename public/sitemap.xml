@@ -9,166 +9,166 @@
 >
     <!-- Homepage -->
     <url>
-        <loc>https://www.aidest.co.ke/</loc>
+        <loc>https://www.aidestconsulting.co.ke/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <!-- Company pages -->
     <url>
-        <loc>https://www.aidest.co.ke/about</loc>
+        <loc>https://www.aidestconsulting.co.ke/about</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/team</loc>
+        <loc>https://www.aidestconsulting.co.ke/team</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/careers</loc>
+        <loc>https://www.aidestconsulting.co.ke/careers</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/contact</loc>
+        <loc>https://www.aidestconsulting.co.ke/contact</loc>
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/consultation</loc>
+        <loc>https://www.aidestconsulting.co.ke/consultation</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Services index -->
     <url>
-        <loc>https://www.aidest.co.ke/services</loc>
+        <loc>https://www.aidestconsulting.co.ke/services</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Service detail pages -->
     <url>
-        <loc>https://www.aidest.co.ke/services/project-programme-management</loc>
+        <loc>https://www.aidestconsulting.co.ke/services/project-programme-management</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/services/procurement-supply-chain</loc>
+        <loc>https://www.aidestconsulting.co.ke/services/procurement-supply-chain</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/services/digital-transformation</loc>
+        <loc>https://www.aidestconsulting.co.ke/services/digital-transformation</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/services/healthcare-systems-advisory</loc>
+        <loc>https://www.aidestconsulting.co.ke/services/healthcare-systems-advisory</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Industries index -->
     <url>
-        <loc>https://www.aidest.co.ke/industries</loc>
+        <loc>https://www.aidestconsulting.co.ke/industries</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Industry detail pages -->
     <url>
-        <loc>https://www.aidest.co.ke/industries/government-public-institutions</loc>
+        <loc>https://www.aidestconsulting.co.ke/industries/government-public-institutions</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/industries/ngos-development-organisations</loc>
+        <loc>https://www.aidestconsulting.co.ke/industries/ngos-development-organisations</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/industries/healthcare-organisations</loc>
+        <loc>https://www.aidestconsulting.co.ke/industries/healthcare-organisations</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/industries/private-enterprises</loc>
+        <loc>https://www.aidestconsulting.co.ke/industries/private-enterprises</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Impact and case-study index -->
     <url>
-        <loc>https://www.aidest.co.ke/impact</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Illustrative case-study pages -->
     <url>
-        <loc>https://www.aidest.co.ke/impact/strengthening-programme-delivery-and-accountability</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/strengthening-programme-delivery-and-accountability</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/impact/procurement-governance-and-supplier-performance</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/procurement-governance-and-supplier-performance</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/impact/digital-transformation-for-service-delivery</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/digital-transformation-for-service-delivery</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/impact/health-programme-monitoring-and-decision-support</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/health-programme-monitoring-and-decision-support</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/impact/institutional-capacity-and-operational-strengthening</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/institutional-capacity-and-operational-strengthening</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/impact/project-design-for-development-funding</loc>
+        <loc>https://www.aidestconsulting.co.ke/impact/project-design-for-development-funding</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Insights -->
     <url>
-        <loc>https://www.aidest.co.ke/insights</loc>
+        <loc>https://www.aidestconsulting.co.ke/insights</loc>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Legal pages -->
     <url>
-        <loc>https://www.aidest.co.ke/privacy-policy</loc>
+        <loc>https://www.aidestconsulting.co.ke/privacy-policy</loc>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
 
     <url>
-        <loc>https://www.aidest.co.ke/terms-of-use</loc>
+        <loc>https://www.aidestconsulting.co.ke/terms-of-use</loc>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

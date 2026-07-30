@@ -17,7 +17,7 @@ import { Logo } from "@/components/common/Logo";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 
-const EMAIL_ADDRESS = "info@aidest.co.ke";
+const EMAIL_ADDRESS = "info@aidestconsulting.co.ke";
 const PHONE_DISPLAY = "+254 714 686 134";
 const PHONE_NUMBER = "+254714686134";
 const WHATSAPP_URL = "https://wa.me/254714686134";

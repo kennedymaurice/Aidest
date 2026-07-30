@@ -38,7 +38,7 @@ const contactOptions = [
     },
     {
         title: "Email",
-        value: "info@aidest.co.ke",
+        value: "info@aidestconsulting.co.ke",
         description: "Use the contact form to prepare a detailed enquiry for the Aidest team.",
         href: "#contact-form",
         icon: HiOutlineEnvelope,

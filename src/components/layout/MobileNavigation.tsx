@@ -211,14 +211,14 @@ export function MobileNavigation({ open, onClose }: MobileNavigationProps) {
                                 </span>
 
                                 <a
-                                    href="mailto:info@aidest.co.ke"
+                                    href="mailto:info@aidestconsulting.co.ke"
                                     className="hover:text-aidest-blue flex items-center gap-2 transition"
                                 >
                                     <HiOutlineEnvelope
                                         className="text-aidest-green size-4 shrink-0"
                                         aria-hidden="true"
                                     />
-                                    info@aidest.co.ke
+                                    info@aidestconsulting.co.ke
                                 </a>
                             </div>
                         </div>
