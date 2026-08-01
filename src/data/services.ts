@@ -19,7 +19,7 @@ export const services: Service[] = [
         overview:
             "Aidest supports organisations throughout the project and programme lifecycle, from early-stage concept development and planning to implementation, monitoring, evaluation, learning, and institutional handover. Our approach brings structure to complex assignments by clarifying objectives, responsibilities, timelines, risks, reporting requirements, and decision-making processes. We work with leadership teams, programme managers, implementation partners, and stakeholders to improve delivery discipline and strengthen the systems required for sustained performance.",
         icon: HiOutlineClipboardDocumentCheck,
-        image: "/images/services/project-programme-management.webp",
+        image: "/project-programme-management.webp",
         capabilities: [
             "Project and programme design",
             "Implementation planning and coordination",
@@ -100,7 +100,7 @@ export const services: Service[] = [
         overview:
             "Aidest helps organisations improve the full procurement and supply-chain cycle, from planning and market assessment to sourcing, evaluation, contracting, supplier performance, inventory coordination, and risk management. We combine governance, operational improvement, and practical implementation support to help institutions reduce inefficiencies, improve transparency, and make better-informed purchasing decisions.",
         icon: HiOutlineChartBarSquare,
-        image: "/images/services/procurement-supply-chain.webp",
+        image: "/procurement-supply-chain.webp",
         capabilities: [
             "Procurement planning and needs assessment",
             "Market and supplier assessment",
@@ -181,7 +181,7 @@ export const services: Service[] = [
         overview:
             "Aidest supports organisations to move from fragmented, manual, or inefficient processes towards more connected and practical digital systems. We begin with organisational needs rather than technology alone. Our work may include digital-readiness assessments, process mapping, system requirements, workflow redesign, technology selection, data governance, adoption planning, and implementation support.",
         icon: HiOutlineComputerDesktop,
-        image: "/images/services/digital-transformation.webp",
+        image: "/digital-transformation.webp",
         capabilities: [
             "Digital-readiness assessments",
             "Digital strategy and transformation roadmaps",
@@ -262,7 +262,7 @@ export const services: Service[] = [
         overview:
             "Aidest provides healthcare advisory support to organisations seeking to strengthen health programmes, institutional operations, service-delivery systems, and management decisions. Our approach combines programme management, systems analysis, operational improvement, monitoring, data use, and institutional capacity strengthening within the realities of healthcare delivery.",
         icon: HiOutlineHeart,
-        image: "/images/services/healthcare-systems-advisory.webp",
+        image: "/healthcare-systems-advisory.webp",
         capabilities: [
             "Health systems strengthening",
             "Healthcare programme design and management",

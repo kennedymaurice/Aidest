@@ -20,7 +20,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would undertake a programme diagnostic, review the implementation framework, map stakeholders and responsibilities, and establish a practical delivery structure. The engagement would include an integrated work plan, risk register, reporting templates, performance indicators, governance routines, and capacity-building sessions for programme teams and departmental focal persons.",
         result: "The institution would gain a clearer programme-delivery structure, stronger coordination between departments, more consistent reporting, improved visibility of implementation risks, and a practical framework for tracking progress and supporting evidence-informed management decisions.",
-        image: "/images/case-studies/programme-delivery.webp",
+        image: "/programme-delivery.webp",
         featured: true,
     },
     {
@@ -35,7 +35,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would review the existing procurement process from requisition to contract completion, assess policies and approval workflows, examine supplier-selection practices, and identify operational bottlenecks. The proposed solution would include a procurement planning framework, supplier prequalification criteria, evaluation tools, contract-monitoring templates, and clearer departmental responsibilities.",
         result: "The organisation would have a more predictable and transparent procurement process, stronger documentation, clearer supplier-performance expectations, better coordination between departments, and improved management oversight of purchasing decisions and supply-chain risks.",
-        image: "/images/case-studies/procurement-governance.webp",
+        image: "/procurement-governance.webp",
         featured: true,
     },
     {
@@ -50,7 +50,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would begin with a digital-readiness and process-mapping assessment to identify high-impact opportunities for digitisation. The proposed intervention would define system requirements, redesign selected workflows, establish data-governance standards, support technology selection, and develop an implementation and user-adoption roadmap.",
         result: "The organisation would benefit from simplified workflows, reduced duplication of effort, improved access to operational information, clearer accountability, stronger reporting, and a practical roadmap for sustainable digital transformation.",
-        image: "/images/case-studies/digital-transformation.webp",
+        image: "/digital-transformation.webp",
         featured: true,
     },
     {
@@ -65,7 +65,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would review the programme’s monitoring framework, assess data flows and reporting responsibilities, define priority indicators, and establish practical performance-review tools. The engagement would also support team capacity building in data interpretation, routine review meetings, action tracking, and evidence-informed programme improvement.",
         result: "The programme would have stronger monitoring discipline, more reliable reporting, improved use of data in operational decisions, clearer identification of service-delivery gaps, and a repeatable process for translating programme information into corrective action.",
-        image: "/images/case-studies/health-programme-monitoring.webp",
+        image: "/health-programme-monitoring.webp",
         featured: false,
     },
     {
@@ -80,7 +80,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would conduct an organisational assessment covering governance, structure, workflows, internal controls, human-resource responsibilities, and performance management. The intervention would then develop an institutional-strengthening roadmap, updated role profiles, standard operating procedures, governance routines, and targeted capacity-building activities.",
         result: "The organisation would gain clearer responsibilities, more consistent operational procedures, stronger internal accountability, reduced dependence on informal practices, and a phased roadmap for improving institutional resilience and managing future growth.",
-        image: "/images/case-studies/institutional-strengthening.webp",
+        image: "/institutional-strengthening.webp",
         featured: false,
     },
     {
@@ -95,7 +95,7 @@ export const caseStudies: CaseStudy[] = [
         intervention:
             "Aidest would facilitate problem analysis, stakeholder consultation, theory-of-change development, results-framework design, activity planning, risk assessment, budgeting alignment, monitoring and evaluation planning, and sustainability analysis. The final programme framework would be structured for donor review and practical implementation.",
         result: "The organisation would have a clearer and more compelling programme design, stronger alignment between needs, activities, outputs, and outcomes, better-defined indicators, a more credible implementation plan, and an investment-ready foundation for fundraising and partnership engagement.",
-        image: "/images/case-studies/development-programme-design.webp",
+        image: "/development-programme-design.webp",
         featured: false,
     },
 ];

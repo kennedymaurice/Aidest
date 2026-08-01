@@ -19,7 +19,7 @@ export const industries: Industry[] = [
         overview:
             "Public institutions operate within complex governance, regulatory, financial, political, and stakeholder environments. Aidest helps these organisations translate policies and public priorities into practical programmes, stronger internal systems, better-managed projects, and more transparent operational processes. Our support is designed around the realities of public-sector delivery, including multi-stakeholder coordination, reporting obligations, procurement requirements, limited resources, institutional capacity gaps, and the need to demonstrate public value.",
         icon: HiOutlineBuildingLibrary,
-        image: "/images/industries/government-public-institutions.webp",
+        image: "/government-public-institutions.webp",
         priorities: [
             "Programme delivery",
             "Institutional systems",
@@ -88,7 +88,7 @@ export const industries: Industry[] = [
         overview:
             "Development organisations must balance community needs, donor expectations, programme quality, financial accountability, evidence, sustainability, and operational delivery. Aidest helps NGOs and development partners design stronger interventions, improve programme management, strengthen monitoring and learning, build institutional capacity, and create systems that support credible implementation and reporting. Our approach recognises that effective development work requires both strategic clarity and practical operational systems.",
         icon: HiOutlineGlobeEuropeAfrica,
-        image: "/images/industries/ngos-development-organisations.webp",
+        image: "/ngos-development-organisations.webp",
         priorities: [
             "Programme quality",
             "Monitoring and learning",
@@ -157,7 +157,7 @@ export const industries: Industry[] = [
         overview:
             "Healthcare organisations must deliver safe, responsive, efficient, and sustainable services while managing complex operational, clinical, financial, workforce, procurement, technology, and regulatory realities. Aidest supports healthcare institutions and programmes to improve service-delivery systems, programme coordination, monitoring, data use, institutional capacity, procurement processes, and digital readiness. Our work connects healthcare objectives with stronger organisational and management systems.",
         icon: HiOutlineHeart,
-        image: "/images/industries/healthcare-organisations.webp",
+        image: "/healthcare-organisations.webp",
         priorities: [
             "Health systems",
             "Programme performance",
@@ -226,7 +226,7 @@ export const industries: Industry[] = [
         overview:
             "Growing enterprises often outpace the systems, roles, processes, and technologies that once supported them. Aidest helps private organisations improve operational discipline, clarify organisational structures, strengthen procurement, adopt appropriate technology, manage strategic projects, and create stronger foundations for sustainable expansion. Our support is practical, proportionate, and aligned with business realities.",
         icon: HiOutlineBuildingOffice2,
-        image: "/images/industries/private-enterprises.webp",
+        image: "/private-enterprises.webp",
         priorities: [
             "Operational efficiency",
             "Digital readiness",
