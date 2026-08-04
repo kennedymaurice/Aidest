@@ -10,6 +10,8 @@ interface TeamCardProps {
 }
 
 export function TeamCard({ member, featured = false }: TeamCardProps) {
+    const visibleFocusAreas = member.focusAreas?.slice(0, featured ? 6 : 4);
+
     return (
         <article
             className={cn(
@@ -76,24 +78,30 @@ export function TeamCard({ member, featured = false }: TeamCardProps) {
                     {member.credentials && (
                         <span className="bg-aidest-surface-blue text-aidest-blue inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold">
                             <HiCheckBadge className="size-4" aria-hidden="true" />
+
                             {member.credentials}
                         </span>
                     )}
                 </div>
 
-                <p className="text-aidest-muted mt-5 text-base leading-8">{member.shortBio}</p>
+                {member.shortBio && (
+                    <p className="text-aidest-muted mt-5 text-base leading-8">{member.shortBio}</p>
+                )}
 
-                <div className="mt-7 grid gap-3 sm:grid-cols-2">
-                    {member.focusAreas.slice(0, featured ? 6 : 4).map((area) => (
-                        <div
-                            key={area}
-                            className="text-aidest-ink flex items-start gap-2.5 text-sm leading-6"
-                        >
-                            <span className="bg-aidest-green mt-2 size-1.5 shrink-0 rounded-full" />
-                            <span>{area}</span>
-                        </div>
-                    ))}
-                </div>
+                {visibleFocusAreas && visibleFocusAreas.length > 0 && (
+                    <div className="mt-7 grid gap-3 sm:grid-cols-2">
+                        {visibleFocusAreas.map((area) => (
+                            <div
+                                key={area}
+                                className="text-aidest-ink flex items-start gap-2.5 text-sm leading-6"
+                            >
+                                <span className="bg-aidest-green mt-2 size-1.5 shrink-0 rounded-full" />
+
+                                <span>{area}</span>
+                            </div>
+                        ))}
+                    </div>
+                )}
 
                 {member.linkedin && (
                     <a
