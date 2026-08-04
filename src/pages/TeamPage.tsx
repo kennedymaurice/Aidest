@@ -1,7 +1,6 @@
 import type { IconType } from "react-icons";
 import {
     HiCheck,
-    HiOutlineAcademicCap,
     HiOutlineBriefcase,
     HiOutlineChartBarSquare,
     HiOutlineClipboardDocumentCheck,
