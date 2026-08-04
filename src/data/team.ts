@@ -8,18 +8,22 @@ export interface TeamExpertise {
     description: string;
 }
 
+export type TeamProfileType = "featured" | "simple";
+
 export interface TeamMember {
     slug: string;
     name: string;
     credentials?: string;
     role: string;
-    shortBio: string;
-    bio: string[];
     image: string;
+    profileType: TeamProfileType;
+
+    shortBio?: string;
+    bio?: string[];
     linkedin?: string;
-    expertise: TeamExpertise[];
-    qualifications: TeamCredential[];
-    focusAreas: string[];
+    expertise?: TeamExpertise[];
+    qualifications?: TeamCredential[];
+    focusAreas?: string[];
 }
 
 export const team: TeamMember[] = [
@@ -28,6 +32,7 @@ export const team: TeamMember[] = [
         name: "Ochieng Omondi",
         credentials: "MBA (Supply Chain Management), MCIPS Chartered, CPSP-K, MKISM",
         role: "Founder & Lead Consultant",
+        profileType: "featured",
         shortBio:
             "A procurement, supply-chain and project-management professional helping organisations strengthen systems, improve operational performance and achieve sustainable results.",
         bio: [
@@ -88,5 +93,21 @@ export const team: TeamMember[] = [
             "Performance evaluation",
             "Institutional capacity building",
         ],
+    },
+    {
+        slug: "mwonya-meryl-adhiambo",
+        name: "Mwonya Meryl Adhiambo",
+        credentials: "MBA, MKISM",
+        role: "Supply Chain Analyst",
+        image: "/mwonya-meryl-adhiambo.jpeg",
+        profileType: "simple",
+    },
+    {
+        slug: "kongere-robert-okello",
+        name: "Kongere Robert Okello",
+        credentials: "MBA",
+        role: "Supply Chain Analyst",
+        image: "/kongere-robert-okello.jpeg",
+        profileType: "simple",
     },
 ];
