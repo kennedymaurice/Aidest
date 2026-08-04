@@ -41,7 +41,7 @@ export const team: TeamMember[] = [
             "Through Aidest, he leads client engagements and coordinates multidisciplinary expertise around the requirements of each assignment. This allows the firm to address interconnected challenges across projects, procurement, digital systems, healthcare programmes and organisational development without overstating the size of its permanent internal team.",
             "His consulting approach is grounded in integrity, evidence, collaboration and implementable solutions. He is particularly interested in helping organisations move beyond policy and strategy documents towards systems, practices and capabilities that produce measurable and sustainable value.",
         ],
-        image: "/ochieng-omondi.webp",
+        image: "/omondi-ochieng.webp",
         linkedin: "https://www.linkedin.com/in/ochieng-omondi-mba-mcips-chartered-mkism-3b749b126/",
         expertise: [
             {
@@ -99,7 +99,7 @@ export const team: TeamMember[] = [
         name: "Mwonya Meryl Adhiambo",
         credentials: "MBA, MKISM",
         role: "Supply Chain Analyst",
-        image: "/mwonya-meryl-adhiambo.jpeg",
+        image: "/mwonya-meryl-adhiambo.webp",
         profileType: "simple",
     },
     {
@@ -107,7 +107,7 @@ export const team: TeamMember[] = [
         name: "Kongere Robert Okello",
         credentials: "MBA",
         role: "Supply Chain Analyst",
-        image: "/kongere-robert-okello.jpeg",
+        image: "/kongere-robert-okello.webp",
         profileType: "simple",
     },
 ];
